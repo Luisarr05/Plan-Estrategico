@@ -1,0 +1,1978 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oportunidades División Occidente - Portal Corporativo BBVA</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* ==========================================================================
+       VARIABLES OFICIALES DEL MANUAL DE MARCA BBVA (.ct-master-wrap)
+       ========================================================================== */
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #F7F8F8;
+    }
+
+    .ct-master-wrap {
+      --bbva-sand: #F7F8F8;
+      --bbva-serene: #85C8FF;
+      --bbva-electric: #001391;
+      --bbva-midnight: #070E46;
+      --bbva-white: #FFFFFF;
+
+      --bbva-gray-100: #E2E5E9;
+      --bbva-gray-200: #C8CDD4;
+      --bbva-gray-300: #B0B7C0;
+      --bbva-gray-600: #4A5262;
+
+      --bbva-accent-orange: #FFB56B;
+      --bbva-accent-yellow: #FFE761;
+      --bbva-accent-green: #88E783;
+      --bbva-accent-aqua: #8CE8EA;
+      --ct-teal-box: #007A87;
+
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--bbva-midnight);
+      background-color: var(--bbva-sand);
+      line-height: 1.6;
+      min-height: 100vh;
+      overflow-x: hidden;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    .ct-master-wrap *,
+    .ct-master-wrap *::before,
+    .ct-master-wrap *::after {
+      box-sizing: border-box;
+    }
+
+    .ct-container {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    .ct-serif {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--bbva-electric);
+    }
+
+    .ct-serif-large {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      font-weight: 700;
+      line-height: 0.96;
+    }
+
+    .ct-hidden {
+      display: none !important;
+    }
+
+    /* ==========================================================================
+       ANIMACIONES DE ENTRADA Y MICROINTERACCIONES
+       ========================================================================== */
+    @keyframes ct-fade-up {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes ct-float-icon {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-6px); }
+    }
+
+    @keyframes ct-diamond-pulse {
+      0%, 100% {
+        transform: translateY(0) scale(1);
+        filter: drop-shadow(0 0 14px rgba(140, 232, 234, 0.65));
+      }
+      50% {
+        transform: translateY(-7px) scale(1.06);
+        filter: drop-shadow(0 0 26px rgba(255, 231, 97, 0.9)) drop-shadow(0 0 36px rgba(140, 232, 234, 0.8));
+      }
+    }
+
+    @keyframes ct-shine-hover {
+      0%   { left: -130%; }
+      100% { left: 160%; }
+    }
+
+    @keyframes ct-shine-loop {
+      0%, 65%   { left: -140%; }
+      92%, 100% { left: 160%; }
+    }
+
+    @keyframes ct-sow-shimmer {
+      0%   { transform: translateX(-120%) skewX(-22deg); }
+      100% { transform: translateX(260%) skewX(-22deg); }
+    }
+
+    @keyframes ct-super-card-glow {
+      0% {
+        box-shadow: 0 0 18px rgba(133, 200, 255, 0.35), 0 14px 32px rgba(7, 14, 70, 0.25);
+        border-color: var(--bbva-serene);
+      }
+      100% {
+        box-shadow: 0 0 32px rgba(140, 232, 234, 0.75), 0 18px 40px rgba(0, 19, 145, 0.45);
+        border-color: var(--bbva-accent-aqua);
+      }
+    }
+
+    .ct-stagger-item {
+      opacity: 0;
+      animation: ct-fade-up 0.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* ==========================================================================
+       BOTONES PÍLDORA BBVA CON DESTELLO DIAGONAL
+       ========================================================================== */
+    .ct-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 11px 24px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.86rem;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 50px;
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+      z-index: 1;
+    }
+
+    .ct-btn::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -130%;
+      width: 65%;
+      height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+      transform: skewX(-25deg);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .ct-btn:hover::before {
+      animation: ct-shine-hover 0.75s ease-in-out;
+    }
+
+    .ct-btn-royal {
+      background-color: var(--bbva-electric);
+      color: var(--bbva-sand);
+      border: 1.5px solid var(--bbva-electric);
+      box-shadow: 0 5px 14px rgba(0, 19, 145, 0.22);
+    }
+
+    .ct-btn-royal:hover {
+      background-color: var(--bbva-midnight);
+      color: var(--bbva-white);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(7, 14, 70, 0.34);
+    }
+
+    .ct-btn-pill-tab {
+      background-color: var(--bbva-white);
+      color: var(--bbva-electric);
+      border: 1.5px solid var(--bbva-gray-200);
+      box-shadow: 0 4px 12px rgba(7, 14, 70, 0.05);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      font-size: 0.84rem;
+    }
+
+    .ct-btn-pill-tab:hover {
+      border-color: var(--bbva-electric);
+      transform: translateY(-2px);
+    }
+
+    .ct-btn-pill-tab.active {
+      background: linear-gradient(135deg, var(--bbva-electric) 0%, var(--bbva-midnight) 100%);
+      color: var(--bbva-sand);
+      border: 2px solid var(--bbva-accent-aqua);
+      box-shadow: 0 0 18px rgba(140, 232, 234, 0.65), 0 6px 16px rgba(0, 19, 145, 0.32);
+    }
+
+    .ct-btn-pill-tab.active::before {
+      animation: ct-shine-loop 3.4s infinite;
+    }
+
+    .ct-pill-counter {
+      background: #E8F3FF;
+      color: var(--bbva-electric);
+      padding: 2px 10px;
+      border-radius: 50px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+
+    .ct-btn-pill-tab.active .ct-pill-counter {
+      background: var(--bbva-accent-yellow);
+      color: var(--bbva-midnight);
+    }
+
+    /* ==========================================================================
+       HERO BANNER ("Oportunidades Occidente")
+       ========================================================================== */
+    .ct-hero-banner {
+      position: relative;
+      height: 290px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 24px;
+      background-color: var(--bbva-midnight);
+      background-image:
+        linear-gradient(180deg, rgba(7, 14, 70, 0.64) 0%, rgba(0, 19, 145, 0.58) 100%),
+        url('landmark-bbva-hero.jpeg');
+      background-size: cover;
+      background-position: center;
+      border-bottom: 4px solid var(--bbva-serene);
+      overflow: hidden;
+    }
+
+    .ct-hero-banner::after {
+      content: '';
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(133, 200, 255, 0.16) 0%, transparent 70%);
+      top: -180px;
+      right: -120px;
+      pointer-events: none;
+    }
+
+    .ct-hero-title {
+      position: relative;
+      z-index: 2;
+      color: var(--bbva-sand);
+      font-size: clamp(2.8rem, 5.5vw, 72px);
+      margin: 0;
+      text-shadow: 0 4px 16px rgba(7, 14, 70, 0.45);
+    }
+
+    .ct-top-pillbar {
+      background: var(--bbva-sand);
+      border-bottom: 1px solid var(--bbva-gray-100);
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(10px);
+    }
+
+    .ct-top-pillbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    /* ==========================================================================
+       SECCIÓN EDITORIAL BLANCA CON VIDEO descarga.mp4 + PANORAMA FINANCIERO
+       ========================================================================== */
+    .ct-section-intro {
+      background-color: var(--bbva-white);
+      padding: 44px 0 46px;
+      border-bottom: 1px solid var(--bbva-gray-100);
+    }
+
+    .ct-intro-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .ct-intro-title {
+      font-size: 2.15rem;
+      margin: 0 0 14px;
+      color: var(--bbva-electric);
+    }
+
+    .ct-intro-text {
+      font-size: 0.98rem;
+      color: var(--bbva-midnight);
+      margin: 0 0 26px;
+      line-height: 1.65;
+    }
+
+    .ct-hl-cyan { color: var(--ct-teal-box); font-weight: 700; }
+    .ct-hl-blue { color: var(--bbva-electric); font-weight: 700; }
+
+    .ct-super-kpi-card {
+      position: relative;
+      background: linear-gradient(135deg, var(--bbva-midnight) 0%, var(--bbva-electric) 65%, #0c4a6e 100%);
+      color: var(--bbva-sand);
+      border-radius: 18px;
+      padding: 26px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border: 2px solid var(--bbva-accent-aqua);
+      overflow: hidden;
+      animation: ct-super-card-glow 3.2s infinite alternate ease-in-out;
+      margin-bottom: 18px;
+    }
+
+    .ct-super-kpi-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -140%;
+      width: 70%;
+      height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(247, 248, 248, 0.22), rgba(140, 232, 234, 0.35), transparent);
+      transform: skewX(-25deg);
+      animation: ct-shine-loop 4s infinite;
+      pointer-events: none;
+    }
+
+    .ct-super-kpi-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(90deg, var(--bbva-accent-aqua) 0%, var(--bbva-accent-yellow) 100%);
+      color: var(--bbva-midnight);
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 13px;
+      border-radius: 50px;
+      margin-bottom: 10px;
+    }
+
+    .ct-super-kpi-amount {
+      font-family: Georgia, serif;
+      font-size: clamp(1.7rem, 3vw, 2.25rem);
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--bbva-white);
+      margin: 0 0 6px;
+    }
+
+    .ct-super-kpi-sub {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--bbva-serene);
+    }
+
+    .ct-super-kpi-card img {
+      width: 96px;
+      height: 96px;
+      object-fit: contain;
+      flex-shrink: 0;
+      animation: none !important;
+      filter: none !important;
+    }
+
+    .ct-mini-kpis-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .ct-mini-kpis-row.cols-2 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ct-mini-kpi {
+      background: var(--bbva-sand);
+      border: 1px solid var(--bbva-gray-100);
+      border-bottom: 4px solid var(--bbva-serene);
+      border-radius: 14px;
+      padding: 15px 14px;
+      text-align: center;
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .ct-mini-kpi:hover {
+      transform: translateY(-4px);
+      background: var(--bbva-white);
+      box-shadow: 0 12px 24px rgba(0, 19, 145, 0.09);
+    }
+
+    .ct-mini-kpi img {
+      width: 46px;
+      height: 46px;
+      object-fit: contain;
+      margin-bottom: 6px;
+      filter: drop-shadow(0 5px 10px rgba(7, 14, 70, 0.12));
+    }
+
+    .ct-mini-kpi span {
+      display: block;
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--bbva-gray-600);
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .ct-mini-kpi strong {
+      font-family: Georgia, serif;
+      font-size: 1.18rem;
+      color: var(--bbva-electric);
+    }
+
+    .ct-visual-stage {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 290px;
+      background: var(--bbva-white);
+    }
+
+    .ct-coins-video {
+      width: 100%;
+      max-width: 490px;
+      height: auto;
+      display: block;
+      border: none;
+      outline: none;
+      background-color: var(--bbva-white);
+      mix-blend-mode: multiply;
+      filter: brightness(1.08) contrast(1.06);
+      -webkit-mask-image: radial-gradient(ellipse 82% 80% at 50% 50%, #000 62%, transparent 98%);
+      mask-image: radial-gradient(ellipse 82% 80% at 50% 50%, #000 62%, transparent 98%);
+      pointer-events: none;
+    }
+
+    .ct-spherica-stage {
+      position: relative;
+      width: 320px;
+      height: 280px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ct-spherica-glow {
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(133, 200, 255, 0.38) 0%, rgba(140, 232, 234, 0.14) 55%, transparent 75%);
+    }
+
+    .ct-spherica-main {
+      width: 175px;
+      height: 175px;
+      object-fit: contain;
+      z-index: 2;
+      animation: ct-diamond-pulse 3.2s ease-in-out infinite;
+    }
+
+    .ct-spherica-orb-1 {
+      position: absolute;
+      top: 10px;
+      right: 16px;
+      width: 78px;
+      height: 78px;
+      object-fit: contain;
+      z-index: 3;
+      animation: ct-float-icon 2.8s ease-in-out infinite;
+    }
+
+    .ct-spherica-orb-2 {
+      position: absolute;
+      bottom: 12px;
+      left: 14px;
+      width: 74px;
+      height: 74px;
+      object-fit: contain;
+      z-index: 3;
+      animation: ct-float-icon 3.5s ease-in-out infinite 0.6s;
+    }
+
+    /* ==========================================================================
+       VISTA 1: 4 OFICINAS POR FILA
+       ========================================================================== */
+    .ct-section-main {
+      padding: 42px 0 76px;
+      background-color: var(--bbva-sand);
+    }
+
+    .ct-offices-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 26px;
+    }
+
+    .ct-offices-header-left h2 {
+      font-size: 2rem;
+      margin: 0 0 6px;
+    }
+
+    .ct-offices-header-left p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--bbva-gray-600);
+    }
+
+    .ct-search-right-wrap {
+      width: 100%;
+      max-width: 340px;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .ct-search-right-wrap i {
+      position: absolute;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--bbva-electric);
+      font-size: 0.92rem;
+    }
+
+    .ct-input,
+    .ct-select {
+      width: 100%;
+      padding: 11px 16px 11px 42px;
+      border-radius: 50px;
+      border: 1.5px solid var(--bbva-gray-200);
+      background: var(--bbva-white);
+      color: var(--bbva-midnight);
+      font-size: 0.88rem;
+      font-family: Arial, sans-serif;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .ct-select {
+      padding-left: 16px;
+      cursor: pointer;
+    }
+
+    .ct-input:focus,
+    .ct-select:focus {
+      border-color: var(--bbva-electric);
+      box-shadow: 0 0 0 3px rgba(133, 200, 255, 0.35);
+    }
+
+    .ct-offices-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .ct-office-card {
+      background: var(--bbva-white);
+      border: 1px solid var(--bbva-gray-100);
+      border-bottom: 4px solid var(--bbva-serene);
+      border-radius: 15px;
+      padding: 18px 18px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(7, 14, 70, 0.05);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.3s ease,
+                  border-color 0.3s ease;
+    }
+
+    .ct-office-card:hover {
+      transform: translateY(-7px);
+      border-color: var(--bbva-electric);
+      box-shadow: 0 18px 34px rgba(0, 19, 145, 0.15);
+    }
+
+    .ct-office-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .ct-office-meta {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--bbva-gray-600);
+      text-align: left;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .ct-office-count {
+      background: var(--bbva-electric);
+      color: var(--bbva-white);
+      font-size: 0.73rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 50px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .ct-office-title {
+      font-family: Georgia, serif;
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--bbva-electric);
+      margin: 6px 0 4px;
+      line-height: 1.2;
+      text-align: center;
+      min-height: 2.4em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ct-office-stats {
+      background: var(--bbva-sand);
+      border-radius: 11px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .ct-stat-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.81rem;
+      gap: 6px;
+    }
+
+    .ct-stat-line span {
+      color: var(--bbva-gray-600);
+      white-space: nowrap;
+    }
+
+    .ct-stat-line strong {
+      color: var(--bbva-midnight);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .ct-stat-line strong.ct-hl-bbva {
+      color: var(--bbva-electric);
+      font-size: 0.86rem;
+    }
+
+    .ct-stat-line strong.ct-hl-teal {
+      color: var(--ct-teal-box);
+    }
+
+    .ct-sow-bar {
+      height: 7px;
+      background: var(--bbva-gray-200);
+      border-radius: 50px;
+      overflow: hidden;
+      margin-top: 2px;
+      position: relative;
+    }
+
+    .ct-sow-fill {
+      position: relative;
+      height: 100%;
+      background: linear-gradient(90deg, var(--bbva-electric) 0%, #1d63dc 55%, var(--bbva-serene) 100%);
+      border-radius: 50px;
+      overflow: hidden;
+      box-shadow: 0 0 8px rgba(133, 200, 255, 0.75);
+      transition: width 0.55s ease;
+    }
+
+    .ct-sow-fill::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 55%;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.82) 50%,
+        transparent 100%
+      );
+      animation: ct-sow-shimmer 2.1s infinite ease-in-out;
+      pointer-events: none;
+    }
+
+    .ct-office-cta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.81rem;
+      font-weight: 700;
+      color: var(--bbva-electric);
+      padding-top: 2px;
+    }
+
+    .ct-office-cta i {
+      transition: transform 0.25s ease;
+    }
+
+    .ct-office-card:hover .ct-office-cta i {
+      transform: translateX(4px);
+    }
+
+    /* ==========================================================================
+       VISTA 2: TABLA LIMPIA DE OPORTUNIDADES DE LA OFICINA
+       ========================================================================== */
+    .ct-office-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .ct-filters-grid {
+      background: var(--bbva-white);
+      border: 1px solid var(--bbva-gray-100);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 12px;
+      box-shadow: 0 4px 14px rgba(7, 14, 70, 0.04);
+    }
+
+    .ct-search-box-inline {
+      position: relative;
+    }
+
+    .ct-search-box-inline i {
+      position: absolute;
+      left: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--bbva-electric);
+      font-size: 0.88rem;
+    }
+
+    .ct-table-wrap {
+      background: var(--bbva-white);
+      border: 1px solid var(--bbva-gray-100);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(7, 14, 70, 0.06);
+    }
+
+    .ct-table-scroll {
+      overflow-x: auto;
+    }
+
+    table.ct-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 920px;
+    }
+
+    table.ct-table thead th {
+      background: var(--bbva-midnight);
+      color: var(--bbva-sand);
+      text-align: left;
+      padding: 14px 14px;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-weight: 700;
+      white-space: nowrap;
+      border-bottom: 3px solid var(--bbva-serene);
+    }
+
+    table.ct-table th.num,
+    table.ct-table td.num {
+      text-align: right;
+    }
+
+    table.ct-table tbody tr {
+      border-bottom: 1px solid var(--bbva-gray-100);
+      transition: background-color 0.18s ease;
+    }
+
+    table.ct-table tbody tr:hover {
+      background-color: #F0F7FF;
+    }
+
+    table.ct-table tbody td {
+      padding: 13px 14px;
+      font-size: 0.86rem;
+      vertical-align: middle;
+    }
+
+    .ct-group-title {
+      font-weight: 700;
+      color: var(--bbva-electric);
+      font-size: 0.9rem;
+      line-height: 1.25;
+    }
+
+    .ct-group-sub {
+      font-size: 0.75rem;
+      color: var(--bbva-gray-600);
+      margin-top: 2px;
+    }
+
+    .ct-exec-title {
+      font-weight: 700;
+      color: var(--bbva-midnight);
+      font-size: 0.84rem;
+      line-height: 1.25;
+    }
+
+    .ct-num-bbva {
+      font-weight: 700;
+      color: var(--bbva-electric);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .ct-num-otros {
+      font-weight: 700;
+      color: var(--ct-teal-box);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .ct-num-wallet {
+      font-weight: 700;
+      color: var(--bbva-midnight);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .ct-status-pill-readonly {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px 13px;
+      border-radius: 50px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      border: 1px solid var(--bbva-gray-200);
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    .st-sin        { background: var(--bbva-sand); color: var(--bbva-gray-600); }
+    .st-proceso    { background: #E0F2FE; color: var(--bbva-electric); border-color: var(--bbva-serene); }
+    .st-contactado { background: #FEF3C7; color: #92400E; border-color: #FCD34D; }
+    .st-ganada     { background: #DCFCE7; color: #166534; border-color: #86EFAC; }
+    .st-descartada { background: #FEE2E2; color: #991B1B; border-color: #FCA5A5; }
+
+    .ct-btn-banks {
+      background: var(--bbva-sand);
+      color: var(--bbva-electric);
+      border: 1.5px solid var(--bbva-serene);
+      padding: 7px 14px;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .ct-btn-banks:hover {
+      background: var(--bbva-electric);
+      color: var(--bbva-white);
+      border-color: var(--bbva-electric);
+    }
+
+    /* ==========================================================================
+       MODAL DE DETALLES
+       ========================================================================== */
+    .ct-modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 14, 70, 0.82);
+      backdrop-filter: blur(7px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 9999;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.28s ease, visibility 0.28s ease;
+    }
+
+    .ct-modal-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .ct-modal-box {
+      background: var(--bbva-sand);
+      color: var(--bbva-midnight);
+      width: 100%;
+      max-width: 820px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 18px;
+      border: 2px solid var(--bbva-serene);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+      transform: translateY(20px) scale(0.98);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .ct-modal-overlay.active .ct-modal-box {
+      transform: translateY(0) scale(1);
+    }
+
+    .ct-modal-header {
+      background: linear-gradient(135deg, var(--bbva-midnight) 0%, var(--bbva-electric) 100%);
+      color: var(--bbva-sand);
+      padding: 22px 28px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 3px solid var(--bbva-accent-aqua);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .ct-modal-header h3 {
+      font-family: Georgia, serif;
+      font-size: 1.45rem;
+      margin: 0 0 5px;
+      color: var(--bbva-white);
+      line-height: 1.15;
+    }
+
+    .ct-modal-header span {
+      font-size: 0.84rem;
+      color: var(--bbva-serene);
+    }
+
+    .ct-modal-close {
+      background: rgba(247, 248, 248, 0.14);
+      color: var(--bbva-white);
+      border: 1px solid rgba(133, 200, 255, 0.4);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      font-size: 1.05rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .ct-modal-close:hover {
+      background: #E11D48;
+      border-color: #E11D48;
+      transform: rotate(90deg);
+    }
+
+    .ct-modal-body {
+      padding: 24px 28px 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .ct-top-competitor-box {
+      background: #E0F2FE;
+      border-left: 5px solid var(--bbva-electric);
+      border-radius: 12px;
+      padding: 16px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .ct-bars-container {
+      background: var(--bbva-white);
+      border: 1px solid var(--bbva-gray-100);
+      border-radius: 14px;
+      padding: 20px 22px;
+    }
+
+    .ct-bars-container h4 {
+      font-family: Georgia, serif;
+      font-size: 1.15rem;
+      color: var(--bbva-electric);
+      margin: 0 0 16px;
+    }
+
+    .ct-bank-item {
+      margin-bottom: 14px;
+    }
+
+    .ct-bank-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .ct-bank-item-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      margin-bottom: 5px;
+    }
+
+    .ct-bank-track {
+      height: 10px;
+      background: var(--bbva-sand);
+      border: 1px solid var(--bbva-gray-100);
+      border-radius: 50px;
+      overflow: hidden;
+    }
+
+    .ct-bank-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--bbva-electric) 0%, var(--ct-teal-box) 100%);
+      border-radius: 50px;
+    }
+
+    .ct-loader-clean {
+      text-align: center;
+      padding: 80px 24px;
+    }
+
+    .ct-loader-clean img {
+      width: 96px;
+      height: 96px;
+      object-fit: contain;
+      margin-bottom: 16px;
+      animation: ct-float-icon 2s ease-in-out infinite;
+    }
+
+    @media (max-width: 1040px) {
+      .ct-offices-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .ct-filters-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .ct-intro-grid {
+        grid-template-columns: 1fr;
+      }
+      .ct-offices-header-row {
+        align-items: stretch;
+      }
+      .ct-search-right-wrap {
+        max-width: 100%;
+      }
+      .ct-offices-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .ct-offices-grid,
+      .ct-filters-grid,
+      .ct-mini-kpis-row,
+      .ct-mini-kpis-row.cols-2 {
+        grid-template-columns: 1fr;
+      }
+      .ct-super-kpi-card {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="ct-master-wrap">
+
+  <!-- ================= HERO BANNER CORPORATIVO ================= -->
+  <header class="ct-hero-banner">
+    <h1 class="ct-hero-title ct-serif-large">Oportunidades<br>Occidente</h1>
+  </header>
+
+  <!-- ================= BARRA SUPERIOR LIMPIA ================= -->
+  <nav class="ct-top-pillbar">
+    <div class="ct-container ct-top-pillbar-inner">
+      <button type="button" class="ct-btn ct-btn-pill-tab active" id="tab-ODISEO_GPOS" onclick="cambiarPestana('ODISEO_GPOS')">
+        <i class="fa-solid fa-compass"></i> Cartera ODISEO
+        <span class="ct-pill-counter" id="badge-ODISEO_GPOS">0</span>
+      </button>
+      <button type="button" class="ct-btn ct-btn-pill-tab" id="tab-PERSEO_GPOS" onclick="cambiarPestana('PERSEO_GPOS')">
+        <i class="fa-solid fa-star"></i> Cartera PERSEO
+        <span class="ct-pill-counter" id="badge-PERSEO_GPOS">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ================= PANTALLA DE CARGA INICIAL ================= -->
+  <div id="box-loading" class="ct-loader-clean">
+    <img src="https://assets.bbvaexperience.com/spherica/visual/microillustrations/hourglass-glass.png" alt="Cargando">
+    <h3 class="ct-serif" style="font-size:1.5rem;margin:0 0 6px;">Preparando panorama de Occidente</h3>
+    <p style="margin:0;color:var(--bbva-gray-600);font-size:0.94rem;">Conectando con las carteras ODISEO y PERSEO...</p>
+  </div>
+
+  <!-- ================= SECCIÓN 1: EDITORIAL CON VIDEO descarga.mp4 Y PANORAMA ================= -->
+  <section id="sec-panorama" class="ct-section-intro ct-hidden">
+    <div class="ct-container">
+      <div class="ct-intro-grid">
+        <div>
+          <h2 class="ct-intro-title ct-serif" id="lbl-panorama-titulo">Panorama Divisional Occidente</h2>
+          <p class="ct-intro-text" id="lbl-panorama-desc">
+            Explora por <span class="ct-hl-blue">Oficina</span> el posicionamiento actual de <span class="ct-hl-blue">Saldo BBVA</span>, el potencial en <span class="ct-hl-cyan">otros bancos</span> y el estatus informativo registrado en Google Sheets.
+          </p>
+
+          <div id="panorama-kpis-dinamicos"></div>
+        </div>
+
+        <div class="ct-visual-stage">
+          <video id="vid-descarga" class="ct-coins-video" src="descarga.mp4" autoplay loop muted playsinline
+                 onerror="mostrarEscenaSpherica()"></video>
+
+          <div id="fallback-spherica" class="ct-spherica-stage ct-hidden">
+            <div class="ct-spherica-glow"></div>
+            <img src="https://assets.bbvaexperience.com/spherica/visual/microillustrations/values-bbva-trader-glass.png" alt="BBVA Analytics" class="ct-spherica-main">
+            <img src="https://assets.bbvaexperience.com/spherica/visual/microillustrations/ai-glass.png" alt="IA BBVA" class="ct-spherica-orb-1">
+            <img src="https://assets.bbvaexperience.com/spherica/visual/microillustrations/virtual-card-glass.png" alt="Cartera" class="ct-spherica-orb-2">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECCIÓN 2: OFICINAS (4 POR FILA) -> TABLA DE OPORTUNIDADES ================= -->
+  <section id="sec-contenido" class="ct-section-main ct-hidden">
+    <div class="ct-container">
+
+      <!-- NIVEL 1: 4 OFICINAS POR FILA -->
+      <div id="sec-oficinas">
+        <div class="ct-offices-header-row">
+          <div class="ct-offices-header-left">
+            <h2 class="ct-serif">Oficinas Occidente</h2>
+            <p>Haz clic en una oficina para ver sus grupos empresariales, ejecutivos, saldos y estatus.</p>
+          </div>
+
+          <div class="ct-search-right-wrap">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="inp-buscar-oficina" class="ct-input" placeholder="Buscar oficina, grupo o ejecutivo..." oninput="renderOficinas()">
+          </div>
+        </div>
+
+        <div id="grid-oficinas" class="ct-offices-grid"></div>
+      </div>
+
+      <!-- NIVEL 2: TABLA LIMPIA DE LA OFICINA SELECCIONADA -->
+      <div id="sec-detalle-oficina" class="ct-hidden">
+        <div class="ct-office-nav">
+          <button type="button" class="ct-btn ct-btn-royal" onclick="volverAOficinas()">
+            <i class="fa-solid fa-arrow-left"></i> Volver a Oficinas
+          </button>
+          <div style="text-align:right;">
+            <h2 class="ct-serif" id="lbl-oficina-titulo" style="margin:0;font-size:1.75rem;">OFICINA</h2>
+            <span id="lbl-oficina-sub" style="font-size:0.84rem;color:var(--bbva-gray-600);"></span>
+          </div>
+        </div>
+
+        <div class="ct-filters-grid">
+          <div class="ct-search-box-inline">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="inp-filtro-grupo" class="ct-input" placeholder="Buscar grupo, ejecutivo, RFC o banco..." oninput="renderTabla()">
+          </div>
+
+          <select id="sel-ejecutivo" class="ct-select" onchange="renderTabla()">
+            <option value="">Todos los ejecutivos</option>
+          </select>
+
+          <select id="sel-estatus" class="ct-select" onchange="renderTabla()">
+            <option value="">Todos los estatus</option>
+          </select>
+
+          <select id="sel-orden" class="ct-select" onchange="renderTabla()"></select>
+        </div>
+
+        <div class="ct-table-wrap">
+          <div class="ct-table-scroll">
+            <table class="ct-table">
+              <thead id="thead-grupos"></thead>
+              <tbody id="tbody-grupos"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= NIVEL 3: MODAL DE DETALLES ================= -->
+  <div class="ct-modal-overlay" id="modal-bancos" role="dialog" aria-modal="true" onclick="cerrarModalOverlay(event)">
+    <div class="ct-modal-box">
+      <div class="ct-modal-header">
+        <div>
+          <h3 id="mdl-titulo">Grupo Empresarial</h3>
+          <span id="mdl-sub">Oficina · Ejecutivo · Estado</span>
+        </div>
+        <button type="button" class="ct-modal-close" onclick="cerrarModal()" aria-label="Cerrar">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="ct-modal-body" id="mdl-body"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  /* ==========================================================================
+     LINK CONECTADO A TU GOOGLE APPS SCRIPT
+     ========================================================================== */
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwoidOtjfA53MjBgpMMZ_W26KUVSgmDBkVDzrDaRdacx6ybPDD16LypJiaK7Ln_5Uo-/exec';
+
+  const ILLUST = {
+    sme:      'https://assets.bbvaexperience.com/spherica/visual/microillustrations/sme-glass.png',
+    saving:   'https://assets.bbvaexperience.com/spherica/visual/microillustrations/saving-glass.png',
+    dollar:   'https://assets.bbvaexperience.com/spherica/visual/microillustrations/dollar-large-glass.png',
+    ascender: 'https://assets.bbvaexperience.com/spherica/visual/microillustrations/ascender-glass.png',
+    doc:      'https://assets.bbvaexperience.com/spherica/visual/microillustrations/official-document-glass.png',
+    charts:   'https://assets.bbvaexperience.com/spherica/visual/microillustrations/charts-glass.png',
+    list:     'https://assets.bbvaexperience.com/spherica/visual/microillustrations/list-glass.png'
+  };
+
+  const BANCOS_MAP = [
+    { key: 'AMERICAN_EXPRESS', label: 'American Express' },
+    { key: 'BANCO_ACTINVER',   label: 'Actinver' },
+    { key: 'BANCO_AFIRME',     label: 'Afirme' },
+    { key: 'BANCO_BANBAJIO',   label: 'BanBajío' },
+    { key: 'BANCO_BANCOPPEL',  label: 'BanCoppel' },
+    { key: 'BANCO_BANCREA',    label: 'Bancrea' },
+    { key: 'BANCO_BANORTE',    label: 'Banorte' },
+    { key: 'BANCO_BANREGIO',   label: 'Banregio' },
+    { key: 'BANCO_BANSI',      label: 'Bansí' },
+    { key: 'BANCO_CITIBANAMEX',label: 'Citibanamex' },
+    { key: 'BANCO_MIFEL',      label: 'Banca Mifel' },
+    { key: 'BANCO_SANTANDER',  label: 'Santander' },
+    { key: 'BANCO_SCOTIABANK', label: 'Scotiabank' },
+    { key: 'CIBANCO',          label: 'CIBanco' },
+    { key: 'INTERCAM',         label: 'Intercam' },
+    { key: 'NO_IDENTIFICADO',  label: 'No Identificado' }
+  ];
+
+  let DATA = { ODISEO_GPOS: [], PERSEO_GPOS: [] };
+  let PESTANA = 'ODISEO_GPOS';
+  let OFICINA = null;
+
+  function esPerseo() {
+    return PESTANA === 'PERSEO_GPOS';
+  }
+
+  function mostrarEscenaSpherica() {
+    const v = document.getElementById('vid-descarga');
+    const f = document.getElementById('fallback-spherica');
+    if (v) v.classList.add('ct-hidden');
+    if (f) f.classList.remove('ct-hidden');
+  }
+
+  function limpiarOficina(raw) {
+    if (!raw) return 'SIN OFICINA';
+    let s = String(raw).trim().toUpperCase();
+    s = s
+      .replace(/^EMPRESAS\s+Y\s+GOBIERNO\s+/i, '')
+      .replace(/^CENTRO\s+EMPRESARIAL\s+/i, '')
+      .replace(/^CENTRO\s+/i, '')
+      .replace(/^EMPRESAS\s+/i, '')
+      .replace(/\bCORPORATIVO\b\s*/gi, '')
+      .replace(/\s+ME$/i, '');
+    return s.trim() || String(raw).trim();
+  }
+
+  function configurarOpcionesOrden() {
+    const sel = document.getElementById('sel-orden');
+    if (!sel) return;
+    if (esPerseo()) {
+      sel.innerHTML = `
+        <option value="otros_desc">Mayor Saldo Otros Bancos</option>
+        <option value="bancos_desc">Mayor número de bancos</option>
+        <option value="grupo_asc">Grupo (A - Z)</option>
+      `;
+    } else {
+      sel.innerHTML = `
+        <option value="bbva_desc">Mayor Saldo BBVA</option>
+        <option value="otros_desc">Mayor Saldo Otros Bancos</option>
+        <option value="wallet_desc">Mayor Wallet Total</option>
+        <option value="sow_asc">Menor % SOW BBVA</option>
+        <option value="grupo_asc">Grupo (A - Z)</option>
+      `;
+    }
+  }
+
+  function aNum(v) {
+    if (typeof v === 'number') return isNaN(v) ? 0 : v;
+    if (v === null || v === undefined || v === '') return 0;
+    const limpio = String(v).replace(/[$,%\s,]/g, '');
+    const n = parseFloat(limpio);
+    return isNaN(n) ? 0 : n;
+  }
+
+  function aPctDecimal(v) {
+    if (v === null || v === undefined || v === '') return 0;
+    const str = String(v).trim();
+    const num = aNum(v);
+    if (str.includes('%') || num > 1.0001) return num / 100;
+    return num;
+  }
+
+  function normalizarHoja(rawSheet) {
+    if (!Array.isArray(rawSheet) || rawSheet.length === 0) return [];
+
+    let objetos = rawSheet;
+    if (Array.isArray(rawSheet[0])) {
+      const headers = rawSheet[0].map(h => String(h || '').trim());
+      objetos = [];
+      for (let r = 1; r < rawSheet.length; r++) {
+        const obj = { __rowNumber: r + 1 };
+        headers.forEach((h, i) => { obj[h] = rawSheet[r][i]; });
+        objetos.push(obj);
+      }
+    }
+
+    return objetos.map((item, idx) => {
+      if (item.grupo !== undefined && item.oficina !== undefined && Array.isArray(item.bancos)) {
+        return {
+          ...item,
+          oficina: limpiarOficina(item.nbCrOriginal || item.oficina),
+          sow: aPctDecimal(item.sow),
+          pctBancoPrincipal: aPctDecimal(item.pctBancoPrincipal),
+          estatus: String(item.estatus || '').trim() || 'Sin estatus'
+        };
+      }
+
+      const mapLower = {};
+      Object.keys(item).forEach(k => { mapLower[k.toLowerCase().trim()] = item[k]; });
+      const get = (col) => mapLower[col.toLowerCase()];
+
+      const nbCr = String(get('nb_cr') || '');
+      const saldoBbva = aNum(get('saldo_bbva'));
+      const saldoOtros = aNum(get('saldo_otros_bancos'));
+      const wallet = get('wallet_total') !== undefined ? aNum(get('wallet_total')) : (saldoBbva + saldoOtros);
+      const sow = get('sow_bbva') !== undefined ? aPctDecimal(get('sow_bbva')) : (wallet > 0 ? saldoBbva / wallet : 0);
+
+      const bancos = [];
+      BANCOS_MAP.forEach(b => {
+        const monto = aNum(get('credito_' + b.key));
+        const pctRaw = get('pct_' + b.key);
+        const pct = pctRaw !== undefined ? aPctDecimal(pctRaw) : (saldoOtros > 0 ? monto / saldoOtros : 0);
+        if (monto > 0) {
+          bancos.push({ banco: b.label, saldo: monto, pct: pct });
+        }
+      });
+      bancos.sort((a, b) => b.saldo - a.saldo);
+
+      return {
+        rowNumber: item.rowNumber || item.__rowNumber || (idx + 2),
+        idGrupo: String(get('business_group_id') || ''),
+        grupo: String(get('nb_grupo') || 'SIN NOMBRE'),
+        segmento: String(get('segmento_g') || ''),
+        cr: String(get('cr') || ''),
+        nbCrOriginal: nbCr,
+        oficina: limpiarOficina(nbCr),
+        ejecutivo: String(get('nb_ejecutivo') || 'SIN ASIGNAR'),
+        liga: String(get('liga_ejecutivo') || ''),
+        rfc: String(get('rfc') || ''),
+        sector: String(get('sector_desc') || ''),
+        estado: String(get('estado') || 'N/D').trim() || 'N/D',
+        saldoBbva: saldoBbva,
+        saldoOtros: saldoOtros,
+        wallet: wallet,
+        sow: sow,
+        numCreditosOtros: aNum(get('num_creditos_otros')),
+        numBancosOtros: aNum(get('num_bancos_otros')),
+        ticketMedioOtros: aNum(get('ticket_medio_otros')),
+        bancoPrincipal: String(get('banco_externo_principal') || 'Sin banco externo').trim() || 'Sin banco externo',
+        saldoBancoPrincipal: aNum(get('saldo_banco_principal')),
+        pctBancoPrincipal: aPctDecimal(get('pct_externo_banco_principal')),
+        estatus: String(get('estatus') || '').trim() || 'Sin estatus',
+        bancos: bancos
+      };
+    }).filter(r => r.grupo !== 'SIN NOMBRE' || r.idGrupo !== '');
+  }
+
+  function procesarPayload(res) {
+    const origen = res.pestanas || res.data || res;
+    DATA = {
+      ODISEO_GPOS: normalizarHoja(origen.ODISEO_GPOS || []),
+      PERSEO_GPOS: normalizarHoja(origen.PERSEO_GPOS || [])
+    };
+
+    document.getElementById('badge-ODISEO_GPOS').textContent = DATA.ODISEO_GPOS.length;
+    document.getElementById('badge-PERSEO_GPOS').textContent = DATA.PERSEO_GPOS.length;
+
+    configurarOpcionesOrden();
+
+    document.getElementById('box-loading').classList.add('ct-hidden');
+    document.getElementById('sec-panorama').classList.remove('ct-hidden');
+    document.getElementById('sec-contenido').classList.remove('ct-hidden');
+
+    volverAOficinas();
+  }
+
+  function cargarPorJSONP() {
+    return new Promise((resolve, reject) => {
+      const cbName = '__bbvaOcc_' + Date.now();
+      const script = document.createElement('script');
+      const timer = setTimeout(() => {
+        delete window[cbName];
+        script.remove();
+        reject(new Error('Tiempo de conexión agotado.'));
+      }, 22000);
+
+      window[cbName] = (data) => {
+        clearTimeout(timer);
+        delete window[cbName];
+        script.remove();
+        resolve(data);
+      };
+
+      script.onerror = () => {
+        clearTimeout(timer);
+        delete window[cbName];
+        script.remove();
+        reject(new Error('No se pudo conectar con Google Sheets.'));
+      };
+
+      script.src = SCRIPT_URL + (SCRIPT_URL.includes('?') ? '&' : '?') + 'action=get&format=json&callback=' + cbName;
+      document.body.appendChild(script);
+    });
+  }
+
+  async function iniciarCarga() {
+    if (typeof google !== 'undefined' && google.script && google.script.run) {
+      google.script.run
+        .withSuccessHandler(procesarPayload)
+        .withFailureHandler(err => mostrarError(err.message))
+        .obtenerDatosOportunidades();
+      return;
+    }
+
+    try {
+      const resp = await fetch(SCRIPT_URL + '?action=get&format=json&t=' + Date.now());
+      const json = await resp.json();
+      procesarPayload(json);
+    } catch (e1) {
+      try {
+        const data = await cargarPorJSONP();
+        procesarPayload(data);
+      } catch (e2) {
+        mostrarError(e2.message);
+      }
+    }
+  }
+
+  function mostrarError(msg) {
+    document.getElementById('box-loading').innerHTML =
+      `<img src="${ILLUST.doc}" alt="Aviso">` +
+      `<h3 class="ct-serif" style="margin:0 0 8px;">No fue posible cargar la información</h3>` +
+      `<p style="color:var(--bbva-gray-600);max-width:520px;margin:0 auto;">${esc(msg)}</p>`;
+  }
+
+  function fmtMoney(n) {
+    return '$' + (Number(n) || 0).toLocaleString('es-MX', { maximumFractionDigits: 0 });
+  }
+
+  function fmtCompact(n) {
+    const v = Number(n) || 0;
+    if (v >= 1e9) return '$' + (v / 1e9).toFixed(2) + ' mil M';
+    if (v >= 1e6) return '$' + (v / 1e6).toFixed(1) + ' M';
+    if (v >= 1e3) return '$' + (v / 1e3).toFixed(0) + ' K';
+    return fmtMoney(v);
+  }
+
+  function fmtPct(dec) {
+    return ((Number(dec) || 0) * 100).toFixed(1) + '%';
+  }
+
+  function esc(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function claseEstatus(st) {
+    const s = String(st || '').toLowerCase();
+    if (s.includes('ganada') || s.includes('cerrada')) return 'st-ganada';
+    if (s.includes('descart') || s.includes('perdida')) return 'st-descartada';
+    if (s.includes('contact')) return 'st-contactado';
+    if (s && s !== 'sin estatus') return 'st-proceso';
+    return 'st-sin';
+  }
+
+  function actualizarPanorama(lista, titulo) {
+    let bbva = 0, otros = 0, wallet = 0, creditosExt = 0;
+    lista.forEach(r => {
+      bbva += r.saldoBbva;
+      otros += r.saldoOtros;
+      wallet += r.wallet;
+      creditosExt += (r.numCreditosOtros || 0);
+    });
+    const sow = wallet > 0 ? bbva / wallet : 0;
+
+    document.getElementById('lbl-panorama-titulo').textContent = titulo;
+    const descEl = document.getElementById('lbl-panorama-desc');
+    const contKpi = document.getElementById('panorama-kpis-dinamicos');
+
+    if (esPerseo()) {
+      descEl.innerHTML =
+        'Oportunidades puras de prospección en <span class="ct-hl-blue">Oficinas Occidente</span> donde <span class="ct-hl-cyan">otros bancos</span> mantienen saldo activo.';
+
+      contKpi.innerHTML = `
+        <div class="ct-super-kpi-card">
+          <div style="z-index:2;">
+            <span class="ct-super-kpi-badge"><i class="fa-solid fa-bullseye"></i> Saldo Total en Otros Bancos</span>
+            <div class="ct-super-kpi-amount">${fmtCompact(otros)}</div>
+            <p class="ct-super-kpi-sub">${lista.length.toLocaleString('es-MX')} ${lista.length === 1 ? 'oportunidad identificada' : 'oportunidades identificadas'}</p>
+          </div>
+          <img src="${ILLUST.dollar}" alt="Otros Bancos">
+        </div>
+
+        <div class="ct-mini-kpis-row cols-2">
+          <div class="ct-mini-kpi">
+            <img src="${ILLUST.sme}" alt="Grupos">
+            <span>Grupos Prospecto</span>
+            <strong>${lista.length.toLocaleString('es-MX')}</strong>
+          </div>
+          <div class="ct-mini-kpi">
+            <img src="${ILLUST.list}" alt="Créditos Externos">
+            <span>Créditos en Competencia</span>
+            <strong>${creditosExt.toLocaleString('es-MX')}</strong>
+          </div>
+        </div>
+      `;
+    } else {
+      descEl.innerHTML =
+        'Explora por <span class="ct-hl-blue">Oficina</span> el posicionamiento prioritario de <span class="ct-hl-blue">Saldo BBVA</span>, el saldo en <span class="ct-hl-cyan">otros bancos</span> y el estatus actual de cada grupo.';
+
+      contKpi.innerHTML = `
+        <div class="ct-super-kpi-card">
+          <div style="z-index:2;">
+            <span class="ct-super-kpi-badge"><i class="fa-solid fa-building-columns"></i> Saldo BBVA</span>
+            <div class="ct-super-kpi-amount">${fmtCompact(bbva)}</div>
+            <p class="ct-super-kpi-sub">${lista.length.toLocaleString('es-MX')} ${lista.length === 1 ? 'grupo activo' : 'grupos activos'} · SOW BBVA: ${fmtPct(sow)}</p>
+          </div>
+          <img src="${ILLUST.saving}" alt="Saldo BBVA">
+        </div>
+
+        <div class="ct-mini-kpis-row">
+          <div class="ct-mini-kpi">
+            <img src="${ILLUST.dollar}" alt="Otros Bancos">
+            <span>Saldo Otros Bancos</span>
+            <strong style="color:var(--ct-teal-box);">${fmtCompact(otros)}</strong>
+          </div>
+          <div class="ct-mini-kpi">
+            <img src="${ILLUST.charts}" alt="Wallet Total">
+            <span>Wallet Total</span>
+            <strong>${fmtCompact(wallet)}</strong>
+          </div>
+          <div class="ct-mini-kpi">
+            <img src="${ILLUST.ascender}" alt="SOW BBVA">
+            <span>% SOW BBVA</span>
+            <strong>${fmtPct(sow)}</strong>
+          </div>
+        </div>
+      `;
+    }
+  }
+
+  function cambiarPestana(nueva) {
+    PESTANA = nueva;
+    document.getElementById('tab-ODISEO_GPOS').classList.toggle('active', nueva === 'ODISEO_GPOS');
+    document.getElementById('tab-PERSEO_GPOS').classList.toggle('active', nueva === 'PERSEO_GPOS');
+    configurarOpcionesOrden();
+
+    if (OFICINA) {
+      const tieneDatos = (DATA[PESTANA] || []).some(r => r.oficina === OFICINA);
+      if (tieneDatos) abrirOficina(OFICINA);
+      else volverAOficinas();
+    } else {
+      renderOficinas();
+    }
+  }
+
+  /* ==========================================================================
+     NIVEL 1: 4 OFICINAS POR LÍNEA
+     ========================================================================== */
+  function renderOficinas() {
+    const base = DATA[PESTANA] || [];
+    const q = (document.getElementById('inp-buscar-oficina').value || '').trim().toLowerCase();
+
+    const filtrados = q
+      ? base.filter(r =>
+          r.oficina.toLowerCase().includes(q) ||
+          r.grupo.toLowerCase().includes(q) ||
+          r.ejecutivo.toLowerCase().includes(q)
+        )
+      : base;
+
+    const nombreCartera = esPerseo() ? 'Cartera PERSEO · Occidente' : 'Cartera ODISEO · Occidente';
+    actualizarPanorama(filtrados, nombreCartera);
+
+    const agrupado = {};
+    filtrados.forEach(r => {
+      if (!agrupado[r.oficina]) {
+        agrupado[r.oficina] = {
+          oficina: r.oficina,
+          cr: r.cr,
+          count: 0,
+          bbva: 0,
+          otros: 0,
+          wallet: 0,
+          creditosOtros: 0,
+          ejecutivos: new Set()
+        };
+      }
+      const o = agrupado[r.oficina];
+      o.count++;
+      o.bbva += r.saldoBbva;
+      o.otros += r.saldoOtros;
+      o.wallet += r.wallet;
+      o.creditosOtros += (r.numCreditosOtros || 0);
+      if (r.ejecutivo) o.ejecutivos.add(r.ejecutivo);
+    });
+
+    const tarjetas = Object.values(agrupado).sort((a, b) =>
+      esPerseo() ? (b.otros - a.otros) : (b.bbva - a.bbva)
+    );
+    const grid = document.getElementById('grid-oficinas');
+
+    if (tarjetas.length === 0) {
+      grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:36px;color:var(--bbva-gray-600);">No se encontraron oficinas con ese filtro.</div>';
+      return;
+    }
+
+    grid.innerHTML = tarjetas.map((o, idx) => {
+      const delay = Math.min(idx * 0.035, 0.45).toFixed(2);
+      const sow = o.wallet > 0 ? o.bbva / o.wallet : 0;
+      const w = Math.min(100, Math.max(0, sow * 100)).toFixed(1);
+      const param = esc(o.oficina).replace(/'/g, "\\'");
+
+      const statsHtml = esPerseo()
+        ? `
+          <div class="ct-office-stats">
+            <div class="ct-stat-line">
+              <span>Saldo Otros Bancos</span>
+              <strong class="ct-hl-teal">${fmtCompact(o.otros)}</strong>
+            </div>
+            <div class="ct-stat-line">
+              <span>Créditos Externos</span>
+              <strong>${o.creditosOtros.toLocaleString('es-MX')}</strong>
+            </div>
+          </div>
+        `
+        : `
+          <div class="ct-office-stats">
+            <div class="ct-stat-line">
+              <span>Saldo BBVA</span>
+              <strong class="ct-hl-bbva">${fmtCompact(o.bbva)}</strong>
+            </div>
+            <div class="ct-stat-line">
+              <span>Saldo Otros Bancos</span>
+              <strong class="ct-hl-teal">${fmtCompact(o.otros)}</strong>
+            </div>
+            <div class="ct-stat-line">
+              <span>Wallet Total</span>
+              <strong>${fmtCompact(o.wallet)}</strong>
+            </div>
+            <div class="ct-stat-line" style="margin-top:2px;">
+              <span>% SOW BBVA</span>
+              <strong>${fmtPct(sow)}</strong>
+            </div>
+            <div class="ct-sow-bar"><div class="ct-sow-fill" style="width:${w}%"></div></div>
+          </div>
+        `;
+
+      return `
+        <article class="ct-office-card ct-stagger-item" style="animation-delay:${delay}s;" onclick="abrirOficina('${param}')">
+          <div>
+            <div class="ct-office-head">
+              <div class="ct-office-meta">CR ${esc(o.cr)} · ${o.ejecutivos.size} ${o.ejecutivos.size === 1 ? 'ejecutivo' : 'ejecutivos'}</div>
+              <span class="ct-office-count">${o.count} ${o.count === 1 ? 'grupo' : 'grupos'}</span>
+            </div>
+            <h3 class="ct-office-title">${esc(o.oficina)}</h3>
+          </div>
+
+          ${statsHtml}
+
+          <div class="ct-office-cta">
+            <span>Explorar oportunidades</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  function volverAOficinas() {
+    OFICINA = null;
+    document.getElementById('sec-detalle-oficina').classList.add('ct-hidden');
+    document.getElementById('sec-oficinas').classList.remove('ct-hidden');
+    renderOficinas();
+  }
+
+  /* ==========================================================================
+     NIVEL 2: TABLA LIMPIA DE OPORTUNIDADES (BUSCADOR INCLUYE EJECUTIVO)
+     ========================================================================== */
+  function abrirOficina(nombre) {
+    OFICINA = nombre;
+    document.getElementById('sec-oficinas').classList.add('ct-hidden');
+    document.getElementById('sec-detalle-oficina').classList.remove('ct-hidden');
+
+    const filas = (DATA[PESTANA] || []).filter(r => r.oficina === nombre);
+    document.getElementById('lbl-oficina-titulo').textContent = nombre;
+    document.getElementById('lbl-oficina-sub').textContent =
+      (filas[0] ? filas[0].nbCrOriginal + ' · ' : '') + (esPerseo() ? 'Cartera PERSEO' : 'Cartera ODISEO');
+
+    const ejecs = [...new Set(filas.map(r => r.ejecutivo))].sort();
+    document.getElementById('sel-ejecutivo').innerHTML =
+      `<option value="">Todos los ejecutivos (${ejecs.length})</option>` +
+      ejecs.map(e => `<option value="${esc(e)}">${esc(e)}</option>`).join('');
+
+    const ests = [...new Set(filas.map(r => r.estatus))].sort();
+    document.getElementById('sel-estatus').innerHTML =
+      '<option value="">Todos los estatus</option>' +
+      ests.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
+
+    document.getElementById('inp-filtro-grupo').value = '';
+    renderTabla();
+    document.getElementById('sec-contenido').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function renderTabla() {
+    const base = (DATA[PESTANA] || []).filter(r => r.oficina === OFICINA);
+    const q = (document.getElementById('inp-filtro-grupo').value || '').trim().toLowerCase();
+    const ej = document.getElementById('sel-ejecutivo').value;
+    const st = document.getElementById('sel-estatus').value;
+    const ord = document.getElementById('sel-orden').value;
+
+    const lista = base.filter(r => {
+      if (ej && r.ejecutivo !== ej) return false;
+      if (st && r.estatus !== st) return false;
+      if (q) {
+        const ok =
+          r.grupo.toLowerCase().includes(q) ||
+          r.ejecutivo.toLowerCase().includes(q) ||
+          r.rfc.toLowerCase().includes(q) ||
+          r.bancoPrincipal.toLowerCase().includes(q) ||
+          r.idGrupo.toLowerCase().includes(q);
+        if (!ok) return false;
+      }
+      return true;
+    });
+
+    lista.sort((a, b) => {
+      if (ord === 'bbva_desc') return b.saldoBbva - a.saldoBbva;
+      if (ord === 'otros_desc') return b.saldoOtros - a.saldoOtros;
+      if (ord === 'wallet_desc') return b.wallet - a.wallet;
+      if (ord === 'sow_asc') return a.sow - b.sow;
+      if (ord === 'bancos_desc') return b.numBancosOtros - a.numBancosOtros;
+      return a.grupo.localeCompare(b.grupo);
+    });
+
+    actualizarPanorama(lista, `Oficina ${OFICINA}`);
+
+    const thead = document.getElementById('thead-grupos');
+    const tbody = document.getElementById('tbody-grupos');
+
+    if (esPerseo()) {
+      thead.innerHTML = `
+        <tr>
+          <th>GRUPO</th>
+          <th>EJECUTIVO</th>
+          <th>ESTADO</th>
+          <th class="num">SALDO OTROS BANCOS</th>
+          <th>BANCO PRINCIPAL</th>
+          <th>ESTATUS</th>
+          <th style="text-align:center;">OTROS BANCOS</th>
+        </tr>
+      `;
+    } else {
+      thead.innerHTML = `
+        <tr>
+          <th>GRUPO</th>
+          <th>EJECUTIVO</th>
+          <th>ESTADO</th>
+          <th class="num">SALDO BBVA</th>
+          <th class="num">SALDO OTROS BANCOS</th>
+          <th class="num">WALLET TOTAL</th>
+          <th class="num">% SOW BBVA</th>
+          <th>ESTATUS</th>
+          <th style="text-align:center;">OTROS BANCOS</th>
+        </tr>
+      `;
+    }
+
+    const totalCols = esPerseo() ? 7 : 9;
+    if (lista.length === 0) {
+      tbody.innerHTML = `<tr><td colspan="${totalCols}" style="text-align:center;padding:34px;color:var(--bbva-gray-600);">Sin resultados para los filtros seleccionados.</td></tr>`;
+      return;
+    }
+
+    tbody.innerHTML = lista.map(r => {
+      const w = Math.min(100, Math.max(0, r.sow * 100)).toFixed(1);
+
+      if (esPerseo()) {
+        return `
+          <tr>
+            <td>
+              <div class="ct-group-title">${esc(r.grupo)}</div>
+              <div class="ct-group-sub">ID: ${esc(r.idGrupo)} · ${esc(r.segmento)}</div>
+            </td>
+            <td>
+              <div class="ct-exec-title">${esc(r.ejecutivo)}</div>
+            </td>
+            <td>${esc(r.estado)}</td>
+            <td class="num ct-num-otros">${fmtMoney(r.saldoOtros)}</td>
+            <td>
+              <div class="ct-exec-title">${esc(r.bancoPrincipal)}</div>
+              <div class="ct-group-sub">${r.numBancosOtros} ${r.numBancosOtros === 1 ? 'banco' : 'bancos'} · ${r.numCreditosOtros} ${r.numCreditosOtros === 1 ? 'crédito' : 'créditos'}</div>
+            </td>
+            <td>
+              <span class="ct-status-pill-readonly ${claseEstatus(r.estatus)}">${esc(r.estatus)}</span>
+            </td>
+            <td style="text-align:center;">
+              <button type="button" class="ct-btn-banks" onclick="verDetalleBancos(${r.rowNumber})">
+                <i class="fa-solid fa-building-columns"></i> Detalle
+              </button>
+            </td>
+          </tr>
+        `;
+      }
+
+      return `
+        <tr>
+          <td>
+            <div class="ct-group-title">${esc(r.grupo)}</div>
+            <div class="ct-group-sub">ID: ${esc(r.idGrupo)} · ${esc(r.segmento)}</div>
+          </td>
+          <td>
+            <div class="ct-exec-title">${esc(r.ejecutivo)}</div>
+          </td>
+          <td>${esc(r.estado)}</td>
+          <td class="num ct-num-bbva">${fmtMoney(r.saldoBbva)}</td>
+          <td class="num ct-num-otros">${fmtMoney(r.saldoOtros)}</td>
+          <td class="num ct-num-wallet">${fmtMoney(r.wallet)}</td>
+          <td class="num" style="min-width:105px;">
+            <strong style="font-size:0.83rem;display:block;margin-bottom:3px;">${fmtPct(r.sow)}</strong>
+            <div class="ct-sow-bar"><div class="ct-sow-fill" style="width:${w}%"></div></div>
+          </td>
+          <td>
+            <span class="ct-status-pill-readonly ${claseEstatus(r.estatus)}">${esc(r.estatus)}</span>
+          </td>
+          <td style="text-align:center;">
+            <button type="button" class="ct-btn-banks" onclick="verDetalleBancos(${r.rowNumber})">
+              <i class="fa-solid fa-building-columns"></i> Detalle
+            </button>
+          </td>
+        </tr>
+      `;
+    }).join('');
+  }
+
+  /* ==========================================================================
+     NIVEL 3: MODAL DE DETALLES
+     ========================================================================== */
+  function verDetalleBancos(rowNumber) {
+    const r = (DATA[PESTANA] || []).find(x => x.rowNumber === rowNumber);
+    if (!r) return;
+
+    document.getElementById('mdl-titulo').textContent = r.grupo;
+    document.getElementById('mdl-sub').textContent =
+      `Oficina ${r.oficina} · Ejecutivo: ${r.ejecutivo} · Estado: ${r.estado}`;
+
+    const barrasHtml = (!r.bancos || r.bancos.length === 0)
+      ? `<div style="text-align:center;padding:22px;color:var(--bbva-gray-600);">
+           Este grupo no presenta saldo distribuido en otros bancos competidores.
+         </div>`
+      : r.bancos.map(b => {
+          const w = Math.min(100, Math.max(1.5, b.pct * 100)).toFixed(1);
+          return `
+            <div class="ct-bank-item">
+              <div class="ct-bank-item-head">
+                <strong>${esc(b.banco)}</strong>
+                <span><strong>${fmtMoney(b.saldo)}</strong> &nbsp;(${fmtPct(b.pct)})</span>
+              </div>
+              <div class="ct-bank-track">
+                <div class="ct-bank-fill" style="width:${w}%"></div>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+    document.getElementById('mdl-body').innerHTML = `
+      <div class="ct-top-competitor-box">
+        <div>
+          <div style="font-size:0.74rem;font-weight:700;text-transform:uppercase;color:var(--bbva-electric);">
+            <i class="fa-solid fa-trophy"></i> Banco Externo con Mayor Saldo
+          </div>
+          <div style="font-family:Georgia,serif;font-size:1.25rem;font-weight:700;color:var(--bbva-midnight);margin-top:3px;">
+            ${esc(r.bancoPrincipal)}
+          </div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:1.08rem;font-weight:700;color:var(--bbva-electric);">
+            ${fmtMoney(r.saldoBancoPrincipal)} (${fmtPct(r.pctBancoPrincipal)})
+          </div>
+          <div style="font-size:0.78rem;color:var(--bbva-gray-600);">
+            ${r.numCreditosOtros} créditos en ${r.numBancosOtros} bancos · Ticket medio: ${fmtMoney(r.ticketMedioOtros)}
+          </div>
+        </div>
+      </div>
+
+      <div class="ct-bars-container">
+        <h4><i class="fa-solid fa-chart-bar"></i> Saldos y Porcentaje Divididos por Banco</h4>
+        ${barrasHtml}
+      </div>
+    `;
+
+    document.getElementById('modal-bancos').classList.add('active');
+  }
+
+  function cerrarModal() {
+    document.getElementById('modal-bancos').classList.remove('active');
+  }
+
+  function cerrarModalOverlay(e) {
+    if (e.target && e.target.id === 'modal-bancos') cerrarModal();
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') cerrarModal();
+  });
+
+  window.addEventListener('DOMContentLoaded', iniciarCarga);
+</script>
+
+</body>
+</html>
